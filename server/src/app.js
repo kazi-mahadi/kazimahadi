@@ -10,6 +10,7 @@ import writerRoutes from './routes/writer.routes.js'
 import topicRoutes from './routes/topic.routes.js'
 import mongoose from 'mongoose'
 import connectDB from './config/db.js'
+import { ensureDB } from './middlewares/ensureDB.js'
 
 const app = express()
 
@@ -84,6 +85,8 @@ app.get("/health", async (req, res) => {
         })
     }
 })
+
+app.use(ensureDB)
 
 // API routes
 app.use('/api/v1/auth', authRoutes)
