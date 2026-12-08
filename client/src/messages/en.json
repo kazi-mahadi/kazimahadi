@@ -1,0 +1,261 @@
+{
+  "common": {
+    "loading": "Loading…",
+    "cancel": "Cancel"
+  },
+  "nav": {
+    "home": "Home",
+    "blogs": "Blogs",
+    "login": "Login",
+    "dashboard": "Dashboard",
+    "toggleMenu": "Toggle menu"
+  },
+  "language": {
+    "label": "Language",
+    "switchTo": "Switch language"
+  },
+  "languages": {
+    "bn": "Bangla",
+    "en": "English"
+  },
+  "footer": {
+    "rights": "© {year} Kazimahadi. All rights reserved."
+  },
+  "meta": {
+    "description": "Kazimahadi — thoughtful stories and writing.",
+    "blogsTitle": "Blogs",
+    "loginTitle": "Login",
+    "dashboardTitle": "Dashboard",
+    "notFoundTitle": "Page not found",
+    "blogNotFoundTitle": "Blog not found"
+  },
+  "home": {
+    "eyebrow": "Kazimahadi",
+    "heroTitle": "Stories worth slowing down for.",
+    "heroText": "Thoughtful writing from our community of writers — ideas, experiences and perspectives, one story at a time.",
+    "readBlog": "Read the blog",
+    "latest": "Latest stories",
+    "viewAll": "View all →",
+    "offline": "Cannot reach the server right now. Please try again shortly.",
+    "loadError": "Could not load blogs. Please try again."
+  },
+  "blogs": {
+    "title": "All stories",
+    "searchPlaceholder": "Search blogs or topics…",
+    "searchLabel": "Search blogs",
+    "searchButton": "Search",
+    "noResults": "No blogs found for “{query}”.",
+    "empty": "No blogs published yet."
+  },
+  "pagination": {
+    "label": "Pagination",
+    "previous": "← Previous",
+    "next": "Next →",
+    "pageOf": "Page {page, number} of {total, number}"
+  },
+  "card": {
+    "featured": "Featured",
+    "article": "Article"
+  },
+  "blog": {
+    "back": "← All stories",
+    "errorTitle": "Something went wrong",
+    "errorText": "We could not load this story. Please try again shortly.",
+    "backToBlogs": "Back to blogs"
+  },
+  "login": {
+    "title": "Welcome back",
+    "subtitle": "Log in to manage your stories.",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Login",
+    "submitting": "Logging in…",
+    "note": "Accounts are created by an administrator."
+  },
+  "sidebar": {
+    "panelAdmin": "Admin panel",
+    "panelWriter": "Writer panel",
+    "overview": "Overview",
+    "manageBlogs": "Manage Blogs",
+    "addBlog": "Add Blog",
+    "manageWriters": "Manage Writers",
+    "manageTopics": "Manage Topics"
+  },
+  "dashNav": {
+    "viewSite": "View site",
+    "logout": "Logout",
+    "openMenu": "Open menu"
+  },
+  "dashboard": {
+    "adminTitle": "Admin dashboard",
+    "writerTitle": "Your dashboard",
+    "signedInAs": "Signed in as {email}",
+    "addBlog": "Add Blog",
+    "manageBlogs": "Manage Blogs",
+    "manageWriters": "Manage Writers",
+    "totalBlogs": "Total blogs",
+    "myBlogs": "My blogs",
+    "published": "Published",
+    "drafts": "Drafts",
+    "writers": "Writers",
+    "recent": "Recent blogs",
+    "noBlogs": "No blogs yet.",
+    "writeFirst": "Write the first one"
+  },
+  "manage": {
+    "title": "Manage blogs",
+    "add": "Add Blog",
+    "empty": "No blogs yet.",
+    "colBlog": "Blog",
+    "colStatus": "Status",
+    "colAuthor": "Author",
+    "colDate": "Date",
+    "colActions": "Actions",
+    "edit": "Edit",
+    "delete": "Delete",
+    "deleted": "Blog deleted.",
+    "deleteTitle": "Delete this blog?",
+    "deleteMessage": "“{title}” and its cover image will be permanently deleted. This cannot be undone.",
+    "deleting": "Deleting…",
+    "missing": "Missing {language} version",
+    "untitled": "(Untitled)",
+    "filterLabel": "Writer",
+    "allWriters": "All writers"
+  },
+  "status": {
+    "published": "Published",
+    "draft": "Draft"
+  },
+  "blogForm": {
+    "addTitle": "Add blog",
+    "addSubtitle": "Save it as a draft or publish it right away.",
+    "editTitle": "Edit blog",
+    "tabsLabel": "Language versions",
+    "tabComplete": "Complete",
+    "tabIncomplete": "Incomplete",
+    "tabErrors": "Has errors",
+    "fieldTitle": "Blog title",
+    "fieldExcerpt": "Short description",
+    "fieldContent": "Content",
+    "contentPlaceholder": "Write your story. Leave a blank line between paragraphs.",
+    "coverLabel": "Cover image",
+    "coverHint": "JPG, PNG or WebP, up to 5 MB.",
+    "coverHintEdit": "Choose a file only if you want to replace the current image.",
+    "keepCurrent": "Keep current image",
+    "removeImage": "Remove",
+    "previewAlt": "Cover preview",
+    "uploading": "Uploading image… {percent, number}%",
+    "processing": "Processing…",
+    "statusLabel": "Status",
+    "statusHint": "To publish, every field must be filled in both Bangla and English.",
+    "create": "Create blog",
+    "saveChanges": "Save changes",
+    "saving": "Saving…",
+    "uploadingShort": "Uploading…",
+    "loadError": "Could not load this blog.",
+    "topicPlaceholder": "Choose a topic…",
+    "topicLoading": "Loading topics…",
+    "noTopicsAskAdmin": "Ask an admin to create one."
+  },
+  "validation": {
+    "required": "This field is required",
+    "length": "Must be {min, number}-{max, number} characters",
+    "minLength": "Must be at least {min, number} characters",
+    "titleRequired": "Add a title in at least one language",
+    "coverRequired": "Cover image is required",
+    "imageType": "Only JPG, PNG or WebP images are allowed",
+    "imageSize": "Image must be 5 MB or smaller",
+    "email": "Enter a valid email address",
+    "password": "Password is required",
+    "fullName": "Full name must be {min, number}-{max, number} characters",
+    "passwordLength": "Password must be {min, number}-{max, number} characters",
+    "topicRequired": "Please choose a topic",
+    "topicNotFound": "The selected topic no longer exists. Choose another one.",
+    "topicNameLength": "Name must be {min, number}-{max, number} characters",
+    "topicDescLength": "Description must be at most {max, number} characters",
+    "topicDuplicate": "A topic with this name already exists"
+  },
+  "writers": {
+    "title": "Writers",
+    "add": "Add Writer",
+    "empty": "No writers yet. Add the first one.",
+    "colEmail": "Email",
+    "colDate": "Added on",
+    "modalTitle": "Add a writer",
+    "modalHelp": "Enter the writer's name, email and password. Give the password to the writer privately; it cannot be viewed again later.",
+    "emailLabel": "Writer email",
+    "submit": "Add writer",
+    "submitting": "Adding…",
+    "created": "Writer account created for {name} ({email}).",
+    "colName": "Name",
+    "colBlogs": "Blogs",
+    "fullNameLabel": "Full name",
+    "passwordLabel": "Password",
+    "passwordHint": "At least 8 characters. Give this password to the writer privately.",
+    "showPassword": "Show",
+    "hidePassword": "Hide"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "network": "Cannot reach the server. Check your connection and try again.",
+    "invalidCredentials": "Invalid email or password.",
+    "tooManyRequests": "Too many attempts. Please try again later.",
+    "sessionExpired": "Your session has expired. Please log in again.",
+    "forbidden": "You do not have permission to do this.",
+    "ownOnly": "You can only change your own blogs.",
+    "blogNotFound": "Blog not found.",
+    "notFound": "The requested page was not found.",
+    "coverRequired": "Cover image is required.",
+    "imageType": "Only JPG, PNG or WebP images are allowed.",
+    "imageInvalid": "The file is not a valid JPG, PNG or WebP image.",
+    "imageSize": "Image must be 5 MB or smaller.",
+    "imageUpload": "The image could not be uploaded. Please try again.",
+    "emailExists": "A user with this email already exists.",
+    "slugConflict": "Could not create a unique link. Please try again.",
+    "server": "Server error. Please try again shortly.",
+    "duplicate": "This value already exists.",
+    "validation": "Some of the information is invalid.",
+    "topicExists": "A topic with this name already exists.",
+    "topicNotFound": "This topic was not found. It may have been deleted.",
+    "topicInUse": "This topic still has {count, number} blog(s). Move them to another topic first."
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist.",
+    "home": "Back to home"
+  },
+  "a11y": {
+    "checkingAccess": "Checking access…",
+    "close": "Close"
+  },
+  "topics": {
+    "title": "Topics",
+    "manageTitle": "Manage Topics",
+    "add": "Add Topic",
+    "edit": "Edit Topic",
+    "delete": "Delete Topic",
+    "select": "Select Topic",
+    "all": "All Topics",
+    "filterBy": "Filter by Topic",
+    "none": "No Topics Found",
+    "noneHint": "Create the first topic so that writers can choose it.",
+    "name": "Topic Name",
+    "description": "Topic Description",
+    "descHint": "Optional, up to 300 characters.",
+    "colSlug": "Link name",
+    "colBlogs": "Blogs",
+    "save": "Save",
+    "create": "Create topic",
+    "saving": "Saving…",
+    "created": "Topic created.",
+    "updated": "Topic updated.",
+    "deleted": "Topic deleted.",
+    "deleteTitle": "Delete this topic?",
+    "deleteMessage": "“{name}” will be permanently deleted. This cannot be undone.",
+    "selected": "Topic: {name}",
+    "viewAll": "View all blogs",
+    "topicGone": "This topic no longer exists.",
+    "emptyTopic": "No blogs in this topic yet."
+  }
+}
