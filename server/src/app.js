@@ -8,6 +8,8 @@ import blogRoutes from './routes/blog.routes.js'
 import dashboardRoutes from './routes/dashboard.routes.js'
 import writerRoutes from './routes/writer.routes.js'
 import topicRoutes from './routes/topic.routes.js'
+import mongoose from 'mongoose'
+import connectDB from './config/db.js'
 
 const app = express()
 
@@ -24,12 +26,63 @@ app.use(cookieParser())
 app.use(express.static('public'))
 
 //setting for req.body
-app.use(urlencoded({extended: false}))
+app.use(urlencoded({ extended: false }))
 app.use(express.json())
 
 //is server working check
-app.get('/', (req, res)=>{
+app.get('/', (req, res) => {
     res.send('kazimahadi server is running ...')
+})
+
+
+app.get("/health", async (req, res) => {
+    const states = {
+        0: "disconnected",
+        1: "connected",
+        2: "connecting",
+        3: "disconnecting",
+    }
+
+    let dbErrorMessage = null
+
+    if (mongoose.connection.readyState !== 1) {
+        try {
+            await connectDB()
+        } catch (error) {
+            dbErrorMessage = error instanceof Error ? error.message : String(error)
+        }
+    }
+
+    const readyState = mongoose.connection.readyState
+
+    if (readyState !== 1 || !mongoose.connection.db) {
+        return res.status(503).json({
+            success: false,
+            status: "unhealthy",
+            db: states[readyState] ?? "unknown",
+            error: dbErrorMessage || "Database is not connected",
+            timestamp: new Date().toISOString(),
+        })
+    }
+
+    try {
+        await mongoose.connection.db.admin().ping()
+
+        return res.status(200).json({
+            success: true,
+            status: "healthy",
+            db: "connected",
+            timestamp: new Date().toISOString(),
+        })
+    } catch (error) {
+        return res.status(503).json({
+            success: false,
+            status: "unhealthy",
+            db: states[readyState] ?? "error",
+            error: error instanceof Error ? error.message : String(error),
+            timestamp: new Date().toISOString(),
+        })
+    }
 })
 
 // API routes
